@@ -1,0 +1,1541 @@
+[
+  {
+    "id": "sw-kolye-01",
+    "brand": "Swarovski",
+    "name": "Swarovski Swan Siyah Kristal İkonik Kuğu Kolye",
+    "category": "kolye",
+    "price": 365,
+    "image": "/products/sw-kolye-01-1.webp",
+    "gallery": [
+      "/products/sw-kolye-01-1.webp",
+      "/products/sw-kolye-01-2.webp",
+      "/products/sw-kolye-01-3.webp"
+    ],
+    "description": "Swarovski Swan Siyah Kristal İkonik Kuğu Kolye; Swarovski kristal ustalığından ilham alan hassas faset kesimleri ve parlak yüzeyiyle ışığı her açıdan kusursuz yansıtır. Zarif oranları sayesinde gündüzden geceye tüm stillere zahmetsizce eşlik eder.",
+    "material": "316L Paslanmaz Çelik · Yüksek Parlaklıklı Fasetli Kristal",
+    "specs": [
+      "Hassas faset kesimli yüksek parlaklıklı kristal taş işçiliği",
+      "Kararmaya ve suya dirençli anti-alerjik gövde",
+      "Güvenli kilit mekanizması & hafif günlük ergonomi",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim"
+    ],
+    "isAdjustable": false,
+    "badge": "İkonik",
+    "isViral": true,
+    "rating": 4.8,
+    "reviewCount": 64,
+    "originalPrice": 430
+  },
+  {
+    "id": "sw-kolye-02",
+    "brand": "Swarovski",
+    "name": "Swarovski Swan Pembe Kristal İkonik Kuğu Kolye",
+    "category": "kolye",
+    "price": 395,
+    "image": "/products/sw-kolye-02-1.webp",
+    "gallery": [
+      "/products/sw-kolye-02-1.webp",
+      "/products/sw-kolye-02-2.webp",
+      "/products/sw-kolye-02-3.webp"
+    ],
+    "description": "Swarovski Swan Pembe Kristal İkonik Kuğu Kolye; Swarovski kristal ustalığından ilham alan hassas faset kesimleri ve parlak yüzeyiyle ışığı her açıdan kusursuz yansıtır. Zarif oranları sayesinde gündüzden geceye tüm stillere zahmetsizce eşlik eder.",
+    "material": "316L Paslanmaz Çelik · Yüksek Parlaklıklı Fasetli Kristal",
+    "specs": [
+      "Hassas faset kesimli yüksek parlaklıklı kristal taş işçiliği",
+      "Kararmaya ve suya dirençli anti-alerjik gövde",
+      "Güvenli kilit mekanizması & hafif günlük ergonomi",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim"
+    ],
+    "isAdjustable": false,
+    "badge": "Viral",
+    "isViral": true,
+    "rating": 4.9,
+    "reviewCount": 81,
+    "originalPrice": 465
+  },
+  {
+    "id": "sw-kolye-03",
+    "brand": "Swarovski",
+    "name": "Swarovski Swan İkonik Kuğu Kolye",
+    "category": "kolye",
+    "price": 425,
+    "image": "/products/sw-kolye-03-1.webp",
+    "gallery": [
+      "/products/sw-kolye-03-1.webp",
+      "/products/sw-kolye-03-2.webp",
+      "/products/sw-kolye-03-3.webp"
+    ],
+    "description": "Swarovski Swan İkonik Kuğu Kolye; Swarovski kristal ustalığından ilham alan hassas faset kesimleri ve parlak yüzeyiyle ışığı her açıdan kusursuz yansıtır. Zarif oranları sayesinde gündüzden geceye tüm stillere zahmetsizce eşlik eder.",
+    "material": "316L Paslanmaz Çelik · Yüksek Parlaklıklı Fasetli Kristal",
+    "specs": [
+      "Hassas faset kesimli yüksek parlaklıklı kristal taş işçiliği",
+      "Kararmaya ve suya dirençli anti-alerjik gövde",
+      "Güvenli kilit mekanizması & hafif günlük ergonomi",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim"
+    ],
+    "isAdjustable": false,
+    "isViral": false,
+    "rating": 4.8,
+    "reviewCount": 98
+  },
+  {
+    "id": "sw-kolye-04",
+    "brand": "Swarovski",
+    "name": "Swarovski Swan Siyah Kristal İkonik Kuğu Kolye · Edition",
+    "category": "kolye",
+    "price": 455,
+    "image": "/products/sw-kolye-04-1.webp",
+    "gallery": [
+      "/products/sw-kolye-04-1.webp",
+      "/products/sw-kolye-04-2.webp",
+      "/products/sw-kolye-04-3.webp"
+    ],
+    "description": "Swarovski Swan Siyah Kristal İkonik Kuğu Kolye · Edition; Swarovski kristal ustalığından ilham alan hassas faset kesimleri ve parlak yüzeyiyle ışığı her açıdan kusursuz yansıtır. Zarif oranları sayesinde gündüzden geceye tüm stillere zahmetsizce eşlik eder.",
+    "material": "316L Paslanmaz Çelik · Yüksek Parlaklıklı Fasetli Kristal",
+    "specs": [
+      "Hassas faset kesimli yüksek parlaklıklı kristal taş işçiliği",
+      "Kararmaya ve suya dirençli anti-alerjik gövde",
+      "Güvenli kilit mekanizması & hafif günlük ergonomi",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim"
+    ],
+    "isAdjustable": false,
+    "isViral": false,
+    "rating": 4.9,
+    "reviewCount": 115
+  },
+  {
+    "id": "sw-kolye-05",
+    "brand": "Swarovski",
+    "name": "Swarovski Swan Siyah Kristal İkonik Kuğu Kolye · Luxe",
+    "category": "kolye",
+    "price": 485,
+    "image": "/products/sw-kolye-05-1.webp",
+    "gallery": [
+      "/products/sw-kolye-05-1.webp",
+      "/products/sw-kolye-05-2.webp",
+      "/products/sw-kolye-05-3.webp"
+    ],
+    "description": "Swarovski Swan Siyah Kristal İkonik Kuğu Kolye · Luxe; Swarovski kristal ustalığından ilham alan hassas faset kesimleri ve parlak yüzeyiyle ışığı her açıdan kusursuz yansıtır. Zarif oranları sayesinde gündüzden geceye tüm stillere zahmetsizce eşlik eder.",
+    "material": "316L Paslanmaz Çelik · Yüksek Parlaklıklı Fasetli Kristal",
+    "specs": [
+      "Hassas faset kesimli yüksek parlaklıklı kristal taş işçiliği",
+      "Kararmaya ve suya dirençli anti-alerjik gövde",
+      "Güvenli kilit mekanizması & hafif günlük ergonomi",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim"
+    ],
+    "isAdjustable": false,
+    "isViral": false,
+    "rating": 4.8,
+    "reviewCount": 132,
+    "originalPrice": 570
+  },
+  {
+    "id": "pd-kolye-01",
+    "brand": "Pandora",
+    "name": "Pandora Timeless Sparkling Stella Kristal Kolye",
+    "category": "kolye",
+    "price": 507,
+    "originalPrice": 600,
+    "image": "/products/pd-kolye-01-1.webp",
+    "gallery": [
+      "/products/pd-kolye-01-1.webp",
+      "/products/pd-kolye-01-2.webp",
+      "/products/pd-kolye-01-3.webp"
+    ],
+    "description": "Pandora Timeless Sparkling Stella Kristal Kolye; Pandora zamansız mücevher estetiğini yansıtan rafine hatları ve pürüzsüz yüzey işçiliğiyle günlük ve özel davet kombinlerine zahmetsizce eşlik eder. Boyun hattında dengeli duruş sağlayan ince klipsli zinciri ve suya, parfüme dayanıklı paslanmaz yapısıyla gün boyu konforlu kullanım sunar.",
+    "material": "316L Paslanmaz Çelik · Rodyum & 18K Kaplama, Pavé Zirkon",
+    "specs": [
+      "El cilalamalı pürüzsüz yüzey & ikonik klips detayı",
+      "Anti-alerjik, nikel içermeyen cilt dostu alaşım",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim",
+      "42 cm + 5 cm uzatma halkalı ergonomik zincir"
+    ],
+    "isAdjustable": false,
+    "badge": "İkonik",
+    "isViral": true,
+    "rating": 4.8,
+    "reviewCount": 42
+  },
+  {
+    "id": "sc-kolye-01",
+    "brand": "So Chic",
+    "name": "So Chic Lavinya Gümüş Kolye",
+    "category": "kolye",
+    "price": 529,
+    "image": "/products/sc-kolye-01-1.webp",
+    "gallery": [
+      "/products/sc-kolye-01-1.webp",
+      "/products/sc-kolye-01-2.webp",
+      "/products/sc-kolye-01-3.webp"
+    ],
+    "description": "So Chic Lavinya Gümüş Kolye; So Chic modern İstanbul mücevher tasarım çizgisini yansıtan zarif oranları ve yüksek parlaklıktaki koruyucu kaplamasıyla uzun yıllar ilk günkü ışıltısını korur. Boyun hattında dengeli duruş sağlayan ince klipsli zinciri ve suya, parfüme dayanıklı paslanmaz yapısıyla gün boyu konforlu kullanım sunar.",
+    "material": "316L Paslanmaz Çelik · Yüksek Parlaklıklı Koruyucu Kaplama",
+    "specs": [
+      "Kararmaya ve suya dayanıklı 316L paslanmaz çelik yapı",
+      "Anti-alerjik, nikel içermeyen cilt dostu alaşım",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim",
+      "42 cm + 5 cm uzatma halkalı ergonomik zincir"
+    ],
+    "isAdjustable": false,
+    "badge": "Çok Satan",
+    "isViral": true,
+    "rating": 4.7,
+    "reviewCount": 31
+  },
+  {
+    "id": "sc-kolye-02",
+    "brand": "So Chic",
+    "name": "So Chic Minimal Renkler Gümüş Tektaş Kolye",
+    "category": "kolye",
+    "price": 559,
+    "image": "/products/sc-kolye-02-1.webp",
+    "gallery": [
+      "/products/sc-kolye-02-1.webp",
+      "/products/sc-kolye-02-2.webp",
+      "/products/sc-kolye-02-3.webp"
+    ],
+    "description": "So Chic Minimal Renkler Gümüş Tektaş Kolye; So Chic modern İstanbul mücevher tasarım çizgisini yansıtan zarif oranları ve yüksek parlaklıktaki koruyucu kaplamasıyla uzun yıllar ilk günkü ışıltısını korur. Boyun hattında dengeli duruş sağlayan ince klipsli zinciri ve suya, parfüme dayanıklı paslanmaz yapısıyla gün boyu konforlu kullanım sunar.",
+    "material": "316L Paslanmaz Çelik · Yüksek Parlaklıklı Koruyucu Kaplama",
+    "specs": [
+      "Kararmaya ve suya dayanıklı 316L paslanmaz çelik yapı",
+      "Anti-alerjik, nikel içermeyen cilt dostu alaşım",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim",
+      "42 cm + 5 cm uzatma halkalı ergonomik zincir"
+    ],
+    "isAdjustable": false,
+    "isViral": false,
+    "rating": 4.8,
+    "reviewCount": 45
+  },
+  {
+    "id": "sc-kolye-03",
+    "brand": "So Chic",
+    "name": "So Chic Minimal Nazar Gümüş Kolye",
+    "category": "kolye",
+    "price": 589,
+    "image": "/products/sc-kolye-03-1.webp",
+    "gallery": [
+      "/products/sc-kolye-03-1.webp",
+      "/products/sc-kolye-03-2.webp",
+      "/products/sc-kolye-03-3.webp"
+    ],
+    "description": "So Chic Minimal Nazar Gümüş Kolye; So Chic modern İstanbul mücevher tasarım çizgisini yansıtan zarif oranları ve yüksek parlaklıktaki koruyucu kaplamasıyla uzun yıllar ilk günkü ışıltısını korur. Boyun hattında dengeli duruş sağlayan ince klipsli zinciri ve suya, parfüme dayanıklı paslanmaz yapısıyla gün boyu konforlu kullanım sunar.",
+    "material": "316L Paslanmaz Çelik · Yüksek Parlaklıklı Koruyucu Kaplama",
+    "specs": [
+      "Kararmaya ve suya dayanıklı 316L paslanmaz çelik yapı",
+      "Anti-alerjik, nikel içermeyen cilt dostu alaşım",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim",
+      "42 cm + 5 cm uzatma halkalı ergonomik zincir"
+    ],
+    "isAdjustable": false,
+    "badge": "Yeni",
+    "isViral": false,
+    "rating": 4.9,
+    "reviewCount": 59,
+    "originalPrice": 695
+  },
+  {
+    "id": "sc-kolye-04",
+    "brand": "So Chic",
+    "name": "So Chic Doğal Akik Enerjisi Gümüş Kolye",
+    "category": "kolye",
+    "price": 619,
+    "image": "/products/sc-kolye-04-1.webp",
+    "gallery": [
+      "/products/sc-kolye-04-1.webp",
+      "/products/sc-kolye-04-2.webp",
+      "/products/sc-kolye-04-3.webp"
+    ],
+    "description": "So Chic Doğal Akik Enerjisi Gümüş Kolye; So Chic modern İstanbul mücevher tasarım çizgisini yansıtan zarif oranları ve yüksek parlaklıktaki koruyucu kaplamasıyla uzun yıllar ilk günkü ışıltısını korur. Boyun hattında dengeli duruş sağlayan ince klipsli zinciri ve suya, parfüme dayanıklı paslanmaz yapısıyla gün boyu konforlu kullanım sunar.",
+    "material": "316L Paslanmaz Çelik · Yüksek Parlaklıklı Koruyucu Kaplama",
+    "specs": [
+      "Kararmaya ve suya dayanıklı 316L paslanmaz çelik yapı",
+      "Anti-alerjik, nikel içermeyen cilt dostu alaşım",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim",
+      "42 cm + 5 cm uzatma halkalı ergonomik zincir"
+    ],
+    "isAdjustable": false,
+    "isViral": false,
+    "rating": 4.7,
+    "reviewCount": 73
+  },
+  {
+    "id": "sw-kupe-01",
+    "brand": "Swarovski",
+    "name": "Swarovski Signature İkonik Kuğu Küpe",
+    "category": "kupe",
+    "price": 311,
+    "image": "/products/sw-kupe-01-1.webp",
+    "gallery": [
+      "/products/sw-kupe-01-1.webp",
+      "/products/sw-kupe-01-2.webp",
+      "/products/sw-kupe-01-3.webp"
+    ],
+    "description": "Swarovski Signature İkonik Kuğu Küpe; Swarovski kristal ustalığından ilham alan hassas faset kesimleri ve parlak yüzeyiyle ışığı her açıdan kusursuz yansıtır. Zarif oranları sayesinde gündüzden geceye tüm stillere zahmetsizce eşlik eder.",
+    "material": "316L Paslanmaz Çelik · Yüksek Parlaklıklı Fasetli Kristal",
+    "specs": [
+      "Hassas faset kesimli yüksek parlaklıklı kristal taş işçiliği",
+      "Kararmaya ve suya dirençli anti-alerjik gövde",
+      "Güvenli kilit mekanizması & hafif günlük ergonomi",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim"
+    ],
+    "isAdjustable": false,
+    "badge": "İkonik",
+    "isViral": true,
+    "rating": 4.8,
+    "reviewCount": 64,
+    "originalPrice": 365
+  },
+  {
+    "id": "sw-kupe-02",
+    "brand": "Swarovski",
+    "name": "Swarovski Signature Fasetli Kristal Küpe",
+    "category": "kupe",
+    "price": 338,
+    "image": "/products/sw-kupe-02-1.webp",
+    "gallery": [
+      "/products/sw-kupe-02-1.webp",
+      "/products/sw-kupe-02-2.webp",
+      "/products/sw-kupe-02-3.webp"
+    ],
+    "description": "Swarovski Signature Fasetli Kristal Küpe; Swarovski kristal ustalığından ilham alan hassas faset kesimleri ve parlak yüzeyiyle ışığı her açıdan kusursuz yansıtır. Zarif oranları sayesinde gündüzden geceye tüm stillere zahmetsizce eşlik eder.",
+    "material": "316L Paslanmaz Çelik · Yüksek Parlaklıklı Fasetli Kristal",
+    "specs": [
+      "Hassas faset kesimli yüksek parlaklıklı kristal taş işçiliği",
+      "Kararmaya ve suya dirençli anti-alerjik gövde",
+      "Güvenli kilit mekanizması & hafif günlük ergonomi",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim"
+    ],
+    "isAdjustable": false,
+    "badge": "Viral",
+    "isViral": true,
+    "rating": 4.9,
+    "reviewCount": 81,
+    "originalPrice": 400
+  },
+  {
+    "id": "sw-kupe-03",
+    "brand": "Swarovski",
+    "name": "Swarovski Signature İkonik Kuğu Küpe · Edition",
+    "category": "kupe",
+    "price": 368,
+    "image": "/products/sw-kupe-03-1.webp",
+    "gallery": [
+      "/products/sw-kupe-03-1.webp",
+      "/products/sw-kupe-03-2.webp",
+      "/products/sw-kupe-03-3.webp"
+    ],
+    "description": "Swarovski Signature İkonik Kuğu Küpe · Edition; Swarovski kristal ustalığından ilham alan hassas faset kesimleri ve parlak yüzeyiyle ışığı her açıdan kusursuz yansıtır. Zarif oranları sayesinde gündüzden geceye tüm stillere zahmetsizce eşlik eder.",
+    "material": "316L Paslanmaz Çelik · Yüksek Parlaklıklı Fasetli Kristal",
+    "specs": [
+      "Hassas faset kesimli yüksek parlaklıklı kristal taş işçiliği",
+      "Kararmaya ve suya dirençli anti-alerjik gövde",
+      "Güvenli kilit mekanizması & hafif günlük ergonomi",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim"
+    ],
+    "isAdjustable": false,
+    "isViral": false,
+    "rating": 4.8,
+    "reviewCount": 98
+  },
+  {
+    "id": "sw-kupe-04",
+    "brand": "Swarovski",
+    "name": "Swarovski Signature İkonik Kuğu Küpe · Luxe",
+    "category": "kupe",
+    "price": 392,
+    "image": "/products/sw-kupe-04-1.webp",
+    "gallery": [
+      "/products/sw-kupe-04-1.webp",
+      "/products/sw-kupe-04-2.webp",
+      "/products/sw-kupe-04-3.webp"
+    ],
+    "description": "Swarovski Signature İkonik Kuğu Küpe · Luxe; Swarovski kristal ustalığından ilham alan hassas faset kesimleri ve parlak yüzeyiyle ışığı her açıdan kusursuz yansıtır. Zarif oranları sayesinde gündüzden geceye tüm stillere zahmetsizce eşlik eder.",
+    "material": "316L Paslanmaz Çelik · Yüksek Parlaklıklı Fasetli Kristal",
+    "specs": [
+      "Hassas faset kesimli yüksek parlaklıklı kristal taş işçiliği",
+      "Kararmaya ve suya dirençli anti-alerjik gövde",
+      "Güvenli kilit mekanizması & hafif günlük ergonomi",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim"
+    ],
+    "isAdjustable": false,
+    "isViral": false,
+    "rating": 4.9,
+    "reviewCount": 115
+  },
+  {
+    "id": "pd-kupe-01",
+    "brand": "Pandora",
+    "name": "Pandora Timeless Gold Stella Işıltılı Küpe",
+    "category": "kupe",
+    "price": 411,
+    "originalPrice": 485,
+    "image": "/products/pd-kupe-01-1.webp",
+    "gallery": [
+      "/products/pd-kupe-01-1.webp",
+      "/products/pd-kupe-01-2.webp"
+    ],
+    "description": "Pandora Timeless Gold Stella Işıltılı Küpe; Pandora zamansız mücevher estetiğini yansıtan rafine hatları ve pürüzsüz yüzey işçiliğiyle günlük ve özel davet kombinlerine zahmetsizce eşlik eder. Kulakta ağırlık yapmayan dengeli ergonomisi ve güvenli kilit mekanizmasıyla hem tek başına hem de çoklu kombinlerde sofistike bir vurgu yaratır.",
+    "material": "316L Paslanmaz Çelik · Rodyum & 18K Kaplama, Pavé Zirkon",
+    "specs": [
+      "El cilalamalı pürüzsüz yüzey & ikonik klips detayı",
+      "Anti-alerjik, nikel içermeyen cilt dostu alaşım",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim"
+    ],
+    "isAdjustable": false,
+    "badge": "İkonik",
+    "isViral": true,
+    "rating": 4.8,
+    "reviewCount": 42
+  },
+  {
+    "id": "pd-kupe-02",
+    "brand": "Pandora",
+    "name": "Pandora Timeless Gümüş Stella Işıltılı Küpe",
+    "category": "kupe",
+    "price": 438,
+    "image": "/products/pd-kupe-02-1.webp",
+    "gallery": [
+      "/products/pd-kupe-02-1.webp",
+      "/products/pd-kupe-02-2.webp",
+      "/products/pd-kupe-02-3.webp"
+    ],
+    "description": "Pandora Timeless Gümüş Stella Işıltılı Küpe; Pandora zamansız mücevher estetiğini yansıtan rafine hatları ve pürüzsüz yüzey işçiliğiyle günlük ve özel davet kombinlerine zahmetsizce eşlik eder. Kulakta ağırlık yapmayan dengeli ergonomisi ve güvenli kilit mekanizmasıyla hem tek başına hem de çoklu kombinlerde sofistike bir vurgu yaratır.",
+    "material": "316L Paslanmaz Çelik · Rodyum & 18K Kaplama, Pavé Zirkon",
+    "specs": [
+      "El cilalamalı pürüzsüz yüzey & ikonik klips detayı",
+      "Anti-alerjik, nikel içermeyen cilt dostu alaşım",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim"
+    ],
+    "isAdjustable": false,
+    "badge": "Çok Satan",
+    "isViral": true,
+    "rating": 4.9,
+    "reviewCount": 61
+  },
+  {
+    "id": "pd-kupe-03",
+    "brand": "Pandora",
+    "name": "Pandora Celestial Işıltılı Güneş Küpe",
+    "category": "kupe",
+    "price": 465,
+    "image": "/products/pd-kupe-03-1.webp",
+    "gallery": [
+      "/products/pd-kupe-03-1.webp",
+      "/products/pd-kupe-03-2.webp",
+      "/products/pd-kupe-03-3.webp"
+    ],
+    "description": "Pandora Celestial Işıltılı Güneş Küpe; Pandora zamansız mücevher estetiğini yansıtan rafine hatları ve pürüzsüz yüzey işçiliğiyle günlük ve özel davet kombinlerine zahmetsizce eşlik eder. Kulakta ağırlık yapmayan dengeli ergonomisi ve güvenli kilit mekanizmasıyla hem tek başına hem de çoklu kombinlerde sofistike bir vurgu yaratır.",
+    "material": "316L Paslanmaz Çelik · Rodyum & 18K Kaplama, Pavé Zirkon",
+    "specs": [
+      "El cilalamalı pürüzsüz yüzey & ikonik klips detayı",
+      "Anti-alerjik, nikel içermeyen cilt dostu alaşım",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim"
+    ],
+    "isAdjustable": false,
+    "isViral": false,
+    "rating": 4.8,
+    "reviewCount": 80
+  },
+  {
+    "id": "sc-kupe-01",
+    "brand": "So Chic",
+    "name": "So Chic Vintage Nova Sallantılı Gümüş Küpe",
+    "category": "kupe",
+    "price": 484,
+    "image": "/products/sc-kupe-01-1.webp",
+    "gallery": [
+      "/products/sc-kupe-01-1.webp",
+      "/products/sc-kupe-01-2.webp",
+      "/products/sc-kupe-01-3.webp"
+    ],
+    "description": "So Chic Vintage Nova Sallantılı Gümüş Küpe; So Chic modern İstanbul mücevher tasarım çizgisini yansıtan zarif oranları ve yüksek parlaklıktaki koruyucu kaplamasıyla uzun yıllar ilk günkü ışıltısını korur. Kulakta ağırlık yapmayan dengeli ergonomisi ve güvenli kilit mekanizmasıyla hem tek başına hem de çoklu kombinlerde sofistike bir vurgu yaratır.",
+    "material": "316L Paslanmaz Çelik · Yüksek Parlaklıklı Koruyucu Kaplama",
+    "specs": [
+      "Kararmaya ve suya dayanıklı 316L paslanmaz çelik yapı",
+      "Anti-alerjik, nikel içermeyen cilt dostu alaşım",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim"
+    ],
+    "isAdjustable": false,
+    "badge": "Çok Satan",
+    "isViral": true,
+    "rating": 4.7,
+    "reviewCount": 31
+  },
+  {
+    "id": "sc-kupe-02",
+    "brand": "So Chic",
+    "name": "So Chic Lunara İki Renkli Gümüş Küpe",
+    "category": "kupe",
+    "price": 511,
+    "originalPrice": 605,
+    "image": "/products/sc-kupe-02-1.webp",
+    "gallery": [
+      "/products/sc-kupe-02-1.webp",
+      "/products/sc-kupe-02-2.webp",
+      "/products/sc-kupe-02-3.webp"
+    ],
+    "description": "So Chic Lunara İki Renkli Gümüş Küpe; So Chic modern İstanbul mücevher tasarım çizgisini yansıtan zarif oranları ve yüksek parlaklıktaki koruyucu kaplamasıyla uzun yıllar ilk günkü ışıltısını korur. Kulakta ağırlık yapmayan dengeli ergonomisi ve güvenli kilit mekanizmasıyla hem tek başına hem de çoklu kombinlerde sofistike bir vurgu yaratır.",
+    "material": "316L Paslanmaz Çelik · Yüksek Parlaklıklı Koruyucu Kaplama",
+    "specs": [
+      "Kararmaya ve suya dayanıklı 316L paslanmaz çelik yapı",
+      "Anti-alerjik, nikel içermeyen cilt dostu alaşım",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim"
+    ],
+    "isAdjustable": false,
+    "isViral": false,
+    "rating": 4.8,
+    "reviewCount": 45
+  },
+  {
+    "id": "sc-kupe-03",
+    "brand": "So Chic",
+    "name": "So Chic İtalyan Diana Gümüş Halka Küpe",
+    "category": "kupe",
+    "price": 538,
+    "image": "/products/sc-kupe-03-1.webp",
+    "gallery": [
+      "/products/sc-kupe-03-1.webp",
+      "/products/sc-kupe-03-2.webp",
+      "/products/sc-kupe-03-3.webp"
+    ],
+    "description": "So Chic İtalyan Diana Gümüş Halka Küpe; So Chic modern İstanbul mücevher tasarım çizgisini yansıtan zarif oranları ve yüksek parlaklıktaki koruyucu kaplamasıyla uzun yıllar ilk günkü ışıltısını korur. Kulakta ağırlık yapmayan dengeli ergonomisi ve güvenli kilit mekanizmasıyla hem tek başına hem de çoklu kombinlerde sofistike bir vurgu yaratır.",
+    "material": "316L Paslanmaz Çelik · Yüksek Parlaklıklı Koruyucu Kaplama",
+    "specs": [
+      "Kararmaya ve suya dayanıklı 316L paslanmaz çelik yapı",
+      "Anti-alerjik, nikel içermeyen cilt dostu alaşım",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim"
+    ],
+    "isAdjustable": false,
+    "badge": "Yeni",
+    "isViral": false,
+    "rating": 4.9,
+    "reviewCount": 59
+  },
+  {
+    "id": "sw-bileklik-01",
+    "brand": "Swarovski",
+    "name": "Swarovski Millenia Altın Tonlu Sekizgen Kesim Bileklik",
+    "category": "bileklik",
+    "price": 401,
+    "image": "/products/sw-bileklik-01-1.webp",
+    "gallery": [
+      "/products/sw-bileklik-01-1.webp",
+      "/products/sw-bileklik-01-2.webp",
+      "/products/sw-bileklik-01-3.webp"
+    ],
+    "description": "Swarovski Millenia Altın Tonlu Sekizgen Kesim Bileklik; Swarovski kristal ustalığından ilham alan hassas faset kesimleri ve parlak yüzeyiyle ışığı her açıdan kusursuz yansıtır. Zarif oranları sayesinde gündüzden geceye tüm stillere zahmetsizce eşlik eder.",
+    "material": "316L Paslanmaz Çelik · Yüksek Parlaklıklı Fasetli Kristal",
+    "specs": [
+      "Hassas faset kesimli yüksek parlaklıklı kristal taş işçiliği",
+      "Kararmaya ve suya dirençli anti-alerjik gövde",
+      "Güvenli kilit mekanizması & hafif günlük ergonomi",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim"
+    ],
+    "isAdjustable": false,
+    "badge": "İkonik",
+    "isViral": true,
+    "rating": 4.8,
+    "reviewCount": 64,
+    "originalPrice": 475
+  },
+  {
+    "id": "sw-bileklik-02",
+    "brand": "Swarovski",
+    "name": "Swarovski Millenia Altın Tonlu Sekizgen Kesim Bileklik · Edition",
+    "category": "bileklik",
+    "price": 432,
+    "image": "/products/sw-bileklik-02-1.webp",
+    "gallery": [
+      "/products/sw-bileklik-02-1.webp",
+      "/products/sw-bileklik-02-2.webp",
+      "/products/sw-bileklik-02-3.webp"
+    ],
+    "description": "Swarovski Millenia Altın Tonlu Sekizgen Kesim Bileklik · Edition; Swarovski kristal ustalığından ilham alan hassas faset kesimleri ve parlak yüzeyiyle ışığı her açıdan kusursuz yansıtır. Zarif oranları sayesinde gündüzden geceye tüm stillere zahmetsizce eşlik eder.",
+    "material": "316L Paslanmaz Çelik · Yüksek Parlaklıklı Fasetli Kristal",
+    "specs": [
+      "Hassas faset kesimli yüksek parlaklıklı kristal taş işçiliği",
+      "Kararmaya ve suya dirençli anti-alerjik gövde",
+      "Güvenli kilit mekanizması & hafif günlük ergonomi",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim"
+    ],
+    "isAdjustable": false,
+    "badge": "Viral",
+    "isViral": true,
+    "rating": 4.9,
+    "reviewCount": 81,
+    "originalPrice": 510
+  },
+  {
+    "id": "sw-bileklik-03",
+    "brand": "Swarovski",
+    "name": "Swarovski Millenia Mavi Kristal Sekizgen Kesim Bileklik",
+    "category": "bileklik",
+    "price": 463,
+    "image": "/products/sw-bileklik-03-1.webp",
+    "gallery": [
+      "/products/sw-bileklik-03-1.webp",
+      "/products/sw-bileklik-03-2.webp",
+      "/products/sw-bileklik-03-3.webp"
+    ],
+    "description": "Swarovski Millenia Mavi Kristal Sekizgen Kesim Bileklik; Swarovski kristal ustalığından ilham alan hassas faset kesimleri ve parlak yüzeyiyle ışığı her açıdan kusursuz yansıtır. Zarif oranları sayesinde gündüzden geceye tüm stillere zahmetsizce eşlik eder.",
+    "material": "316L Paslanmaz Çelik · Yüksek Parlaklıklı Fasetli Kristal",
+    "specs": [
+      "Hassas faset kesimli yüksek parlaklıklı kristal taş işçiliği",
+      "Kararmaya ve suya dirençli anti-alerjik gövde",
+      "Güvenli kilit mekanizması & hafif günlük ergonomi",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim"
+    ],
+    "isAdjustable": false,
+    "isViral": false,
+    "rating": 4.8,
+    "reviewCount": 98
+  },
+  {
+    "id": "pd-bileklik-01",
+    "brand": "Pandora",
+    "name": "Pandora Moments Gold Yılan Zincir Bileklik",
+    "category": "bileklik",
+    "price": 486,
+    "originalPrice": 575,
+    "image": "/products/pd-bileklik-01-1.webp",
+    "gallery": [
+      "/products/pd-bileklik-01-1.webp",
+      "/products/pd-bileklik-01-2.webp",
+      "/products/pd-bileklik-01-3.webp"
+    ],
+    "description": "Pandora Moments Gold Yılan Zincir Bileklik; Pandora zamansız mücevher estetiğini yansıtan rafine hatları ve pürüzsüz yüzey işçiliğiyle günlük ve özel davet kombinlerine zahmetsizce eşlik eder. Bileği zarifçe saran akışkan formu ve sağlam kilit tokasıyla tek başına minimalist, saatle birlikte katmanlı bir görünüm sunar.",
+    "material": "316L Paslanmaz Çelik · Rodyum & 18K Kaplama, Pavé Zirkon",
+    "specs": [
+      "El cilalamalı pürüzsüz yüzey & ikonik klips detayı",
+      "Anti-alerjik, nikel içermeyen cilt dostu alaşım",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim"
+    ],
+    "isAdjustable": false,
+    "badge": "İkonik",
+    "isViral": true,
+    "rating": 4.8,
+    "reviewCount": 42
+  },
+  {
+    "id": "pd-bileklik-02",
+    "brand": "Pandora",
+    "name": "Pandora Moments Gümüş Yılan Zincir Bileklik",
+    "category": "bileklik",
+    "price": 517,
+    "image": "/products/pd-bileklik-02-1.webp",
+    "gallery": [
+      "/products/pd-bileklik-02-1.webp",
+      "/products/pd-bileklik-02-2.webp",
+      "/products/pd-bileklik-02-3.webp"
+    ],
+    "description": "Pandora Moments Gümüş Yılan Zincir Bileklik; Pandora zamansız mücevher estetiğini yansıtan rafine hatları ve pürüzsüz yüzey işçiliğiyle günlük ve özel davet kombinlerine zahmetsizce eşlik eder. Bileği zarifçe saran akışkan formu ve sağlam kilit tokasıyla tek başına minimalist, saatle birlikte katmanlı bir görünüm sunar.",
+    "material": "316L Paslanmaz Çelik · Rodyum & 18K Kaplama, Pavé Zirkon",
+    "specs": [
+      "El cilalamalı pürüzsüz yüzey & ikonik klips detayı",
+      "Anti-alerjik, nikel içermeyen cilt dostu alaşım",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim"
+    ],
+    "isAdjustable": false,
+    "badge": "Çok Satan",
+    "isViral": true,
+    "rating": 4.9,
+    "reviewCount": 61,
+    "originalPrice": 610
+  },
+  {
+    "id": "pd-bileklik-03",
+    "brand": "Pandora",
+    "name": "Pandora Moments Kalp Klipsli Yılan Zincir Bileklik",
+    "category": "bileklik",
+    "price": 548,
+    "image": "/products/pd-bileklik-03-1.webp",
+    "gallery": [
+      "/products/pd-bileklik-03-1.webp",
+      "/products/pd-bileklik-03-2.webp",
+      "/products/pd-bileklik-03-3.webp"
+    ],
+    "description": "Pandora Moments Kalp Klipsli Yılan Zincir Bileklik; Pandora zamansız mücevher estetiğini yansıtan rafine hatları ve pürüzsüz yüzey işçiliğiyle günlük ve özel davet kombinlerine zahmetsizce eşlik eder. Bileği zarifçe saran akışkan formu ve sağlam kilit tokasıyla tek başına minimalist, saatle birlikte katmanlı bir görünüm sunar.",
+    "material": "316L Paslanmaz Çelik · Rodyum & 18K Kaplama, Pavé Zirkon",
+    "specs": [
+      "El cilalamalı pürüzsüz yüzey & ikonik klips detayı",
+      "Anti-alerjik, nikel içermeyen cilt dostu alaşım",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim"
+    ],
+    "isAdjustable": false,
+    "isViral": false,
+    "rating": 4.8,
+    "reviewCount": 80
+  },
+  {
+    "id": "pd-bileklik-04",
+    "brand": "Pandora",
+    "name": "Pandora Işıltılı Triangle Tennis Bileklik",
+    "category": "bileklik",
+    "price": 579,
+    "image": "/products/pd-bileklik-04-1.webp",
+    "gallery": [
+      "/products/pd-bileklik-04-1.webp",
+      "/products/pd-bileklik-04-2.webp",
+      "/products/pd-bileklik-04-3.webp"
+    ],
+    "description": "Pandora Işıltılı Triangle Tennis Bileklik; Pandora zamansız mücevher estetiğini yansıtan rafine hatları ve pürüzsüz yüzey işçiliğiyle günlük ve özel davet kombinlerine zahmetsizce eşlik eder. Bileği zarifçe saran akışkan formu ve sağlam kilit tokasıyla tek başına minimalist, saatle birlikte katmanlı bir görünüm sunar.",
+    "material": "316L Paslanmaz Çelik · Rodyum & 18K Kaplama, Pavé Zirkon",
+    "specs": [
+      "El cilalamalı pürüzsüz yüzey & ikonik klips detayı",
+      "Anti-alerjik, nikel içermeyen cilt dostu alaşım",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim"
+    ],
+    "isAdjustable": false,
+    "isViral": false,
+    "rating": 4.9,
+    "reviewCount": 99
+  },
+  {
+    "id": "sc-bileklik-01",
+    "brand": "So Chic",
+    "name": "So Chic Su Yolu Ayarlanabilir Gümüş Bileklik",
+    "category": "bileklik",
+    "price": 602,
+    "image": "/products/sc-bileklik-01-1.webp",
+    "gallery": [
+      "/products/sc-bileklik-01-1.webp",
+      "/products/sc-bileklik-01-2.webp",
+      "/products/sc-bileklik-01-3.webp"
+    ],
+    "description": "So Chic Su Yolu Ayarlanabilir Gümüş Bileklik; So Chic modern İstanbul mücevher tasarım çizgisini yansıtan zarif oranları ve yüksek parlaklıktaki koruyucu kaplamasıyla uzun yıllar ilk günkü ışıltısını korur. Bileği zarifçe saran akışkan formu ve sağlam kilit tokasıyla tek başına minimalist, saatle birlikte katmanlı bir görünüm sunar.",
+    "material": "316L Paslanmaz Çelik · Yüksek Parlaklıklı Koruyucu Kaplama",
+    "specs": [
+      "Kararmaya ve suya dayanıklı 316L paslanmaz çelik yapı",
+      "Anti-alerjik, nikel içermeyen cilt dostu alaşım",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim"
+    ],
+    "isAdjustable": false,
+    "badge": "Çok Satan",
+    "isViral": true,
+    "rating": 4.7,
+    "reviewCount": 31
+  },
+  {
+    "id": "sc-bileklik-02",
+    "brand": "So Chic",
+    "name": "So Chic Su Yolu Ayarlanabilir Gümüş Bileklik · Edition",
+    "category": "bileklik",
+    "price": 633,
+    "image": "/products/sc-bileklik-02-1.webp",
+    "gallery": [
+      "/products/sc-bileklik-02-1.webp",
+      "/products/sc-bileklik-02-2.webp",
+      "/products/sc-bileklik-02-3.webp"
+    ],
+    "description": "So Chic Su Yolu Ayarlanabilir Gümüş Bileklik · Edition; So Chic modern İstanbul mücevher tasarım çizgisini yansıtan zarif oranları ve yüksek parlaklıktaki koruyucu kaplamasıyla uzun yıllar ilk günkü ışıltısını korur. Bileği zarifçe saran akışkan formu ve sağlam kilit tokasıyla tek başına minimalist, saatle birlikte katmanlı bir görünüm sunar.",
+    "material": "316L Paslanmaz Çelik · Yüksek Parlaklıklı Koruyucu Kaplama",
+    "specs": [
+      "Kararmaya ve suya dayanıklı 316L paslanmaz çelik yapı",
+      "Anti-alerjik, nikel içermeyen cilt dostu alaşım",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim"
+    ],
+    "isAdjustable": false,
+    "isViral": false,
+    "rating": 4.8,
+    "reviewCount": 45,
+    "originalPrice": 745
+  },
+  {
+    "id": "sc-bileklik-03",
+    "brand": "So Chic",
+    "name": "So Chic Modern Tasarım Ayarlanabilir Gümüş Su Yolu Bileklik",
+    "category": "bileklik",
+    "price": 664,
+    "image": "/products/sc-bileklik-03-1.webp",
+    "gallery": [
+      "/products/sc-bileklik-03-1.webp",
+      "/products/sc-bileklik-03-2.webp",
+      "/products/sc-bileklik-03-3.webp"
+    ],
+    "description": "So Chic Modern Tasarım Ayarlanabilir Gümüş Su Yolu Bileklik; So Chic modern İstanbul mücevher tasarım çizgisini yansıtan zarif oranları ve yüksek parlaklıktaki koruyucu kaplamasıyla uzun yıllar ilk günkü ışıltısını korur. Bileği zarifçe saran akışkan formu ve sağlam kilit tokasıyla tek başına minimalist, saatle birlikte katmanlı bir görünüm sunar.",
+    "material": "316L Paslanmaz Çelik · Yüksek Parlaklıklı Koruyucu Kaplama",
+    "specs": [
+      "Kararmaya ve suya dayanıklı 316L paslanmaz çelik yapı",
+      "Anti-alerjik, nikel içermeyen cilt dostu alaşım",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim"
+    ],
+    "isAdjustable": false,
+    "badge": "Yeni",
+    "isViral": false,
+    "rating": 4.9,
+    "reviewCount": 59
+  },
+  {
+    "id": "sc-sahmerdan-01",
+    "brand": "So Chic",
+    "name": "So Chic Büyülü Kalp Gümüş Şahmeran",
+    "category": "sahmerdan",
+    "price": 325,
+    "image": "/products/sc-sahmerdan-01-1.webp",
+    "gallery": [
+      "/products/sc-sahmerdan-01-1.webp",
+      "/products/sc-sahmerdan-01-2.webp",
+      "/products/sc-sahmerdan-01-3.webp"
+    ],
+    "description": "So Chic Büyülü Kalp Gümüş Şahmeran; So Chic modern İstanbul mücevher tasarım çizgisini yansıtan zarif oranları ve yüksek parlaklıktaki koruyucu kaplamasıyla uzun yıllar ilk günkü ışıltısını korur. El üstünde zarif bir hat çizen ince zincir mimarisi ve ayarlanabilir bilek bağlantısıyla modern yaz ve davet şıklığının imza parçasıdır.",
+    "material": "316L Paslanmaz Çelik · Yüksek Parlaklıklı Koruyucu Kaplama",
+    "specs": [
+      "Kararmaya ve suya dayanıklı 316L paslanmaz çelik yapı",
+      "Anti-alerjik, nikel içermeyen cilt dostu alaşım",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim",
+      "Ayarlanabilir 17 cm + 4 cm bilek zinciri"
+    ],
+    "isAdjustable": false,
+    "badge": "Çok Satan",
+    "isViral": true,
+    "rating": 4.7,
+    "reviewCount": 31,
+    "originalPrice": 385
+  },
+  {
+    "id": "sc-sahmerdan-02",
+    "brand": "So Chic",
+    "name": "So Chic Şans Yıldızı Gümüş Şahmeran",
+    "category": "sahmerdan",
+    "price": 352,
+    "image": "/products/sc-sahmerdan-02-1.webp",
+    "gallery": [
+      "/products/sc-sahmerdan-02-1.webp",
+      "/products/sc-sahmerdan-02-2.webp",
+      "/products/sc-sahmerdan-02-3.webp"
+    ],
+    "description": "So Chic Şans Yıldızı Gümüş Şahmeran; So Chic modern İstanbul mücevher tasarım çizgisini yansıtan zarif oranları ve yüksek parlaklıktaki koruyucu kaplamasıyla uzun yıllar ilk günkü ışıltısını korur. El üstünde zarif bir hat çizen ince zincir mimarisi ve ayarlanabilir bilek bağlantısıyla modern yaz ve davet şıklığının imza parçasıdır.",
+    "material": "316L Paslanmaz Çelik · Yüksek Parlaklıklı Koruyucu Kaplama",
+    "specs": [
+      "Kararmaya ve suya dayanıklı 316L paslanmaz çelik yapı",
+      "Anti-alerjik, nikel içermeyen cilt dostu alaşım",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim",
+      "Ayarlanabilir 17 cm + 4 cm bilek zinciri"
+    ],
+    "isAdjustable": false,
+    "isViral": false,
+    "rating": 4.8,
+    "reviewCount": 45
+  },
+  {
+    "id": "sc-sahmerdan-03",
+    "brand": "So Chic",
+    "name": "So Chic Yuvarlak Kesim Gümüş Şahmeran",
+    "category": "sahmerdan",
+    "price": 379,
+    "image": "/products/sc-sahmerdan-03-1.webp",
+    "gallery": [
+      "/products/sc-sahmerdan-03-1.webp",
+      "/products/sc-sahmerdan-03-2.webp",
+      "/products/sc-sahmerdan-03-3.webp"
+    ],
+    "description": "So Chic Yuvarlak Kesim Gümüş Şahmeran; So Chic modern İstanbul mücevher tasarım çizgisini yansıtan zarif oranları ve yüksek parlaklıktaki koruyucu kaplamasıyla uzun yıllar ilk günkü ışıltısını korur. El üstünde zarif bir hat çizen ince zincir mimarisi ve ayarlanabilir bilek bağlantısıyla modern yaz ve davet şıklığının imza parçasıdır.",
+    "material": "316L Paslanmaz Çelik · Yüksek Parlaklıklı Koruyucu Kaplama",
+    "specs": [
+      "Kararmaya ve suya dayanıklı 316L paslanmaz çelik yapı",
+      "Anti-alerjik, nikel içermeyen cilt dostu alaşım",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim",
+      "Ayarlanabilir 17 cm + 4 cm bilek zinciri"
+    ],
+    "isAdjustable": false,
+    "badge": "Yeni",
+    "isViral": false,
+    "rating": 4.9,
+    "reviewCount": 59
+  },
+  {
+    "id": "sc-sahmerdan-04",
+    "brand": "So Chic",
+    "name": "So Chic Mavi Balık Çift Taraflı Gümüş Şahmeran",
+    "category": "sahmerdan",
+    "price": 406,
+    "image": "/products/sc-sahmerdan-04-1.webp",
+    "gallery": [
+      "/products/sc-sahmerdan-04-1.webp",
+      "/products/sc-sahmerdan-04-2.webp",
+      "/products/sc-sahmerdan-04-3.webp"
+    ],
+    "description": "So Chic Mavi Balık Çift Taraflı Gümüş Şahmeran; So Chic modern İstanbul mücevher tasarım çizgisini yansıtan zarif oranları ve yüksek parlaklıktaki koruyucu kaplamasıyla uzun yıllar ilk günkü ışıltısını korur. El üstünde zarif bir hat çizen ince zincir mimarisi ve ayarlanabilir bilek bağlantısıyla modern yaz ve davet şıklığının imza parçasıdır.",
+    "material": "316L Paslanmaz Çelik · Yüksek Parlaklıklı Koruyucu Kaplama",
+    "specs": [
+      "Kararmaya ve suya dayanıklı 316L paslanmaz çelik yapı",
+      "Anti-alerjik, nikel içermeyen cilt dostu alaşım",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim",
+      "Ayarlanabilir 17 cm + 4 cm bilek zinciri"
+    ],
+    "isAdjustable": false,
+    "isViral": false,
+    "rating": 4.7,
+    "reviewCount": 73
+  },
+  {
+    "id": "sc-sahmerdan-06",
+    "brand": "So Chic",
+    "name": "So Chic Bereket Gümüş Şahmeran",
+    "category": "sahmerdan",
+    "price": 433,
+    "image": "/products/sc-sahmerdan-06-1.webp",
+    "gallery": [
+      "/products/sc-sahmerdan-06-1.webp",
+      "/products/sc-sahmerdan-06-2.webp",
+      "/products/sc-sahmerdan-06-3.webp"
+    ],
+    "description": "So Chic Bereket Gümüş Şahmeran; So Chic modern İstanbul mücevher tasarım çizgisini yansıtan zarif oranları ve yüksek parlaklıktaki koruyucu kaplamasıyla uzun yıllar ilk günkü ışıltısını korur. El üstünde zarif bir hat çizen ince zincir mimarisi ve ayarlanabilir bilek bağlantısıyla modern yaz ve davet şıklığının imza parçasıdır.",
+    "material": "316L Paslanmaz Çelik · Yüksek Parlaklıklı Koruyucu Kaplama",
+    "specs": [
+      "Kararmaya ve suya dayanıklı 316L paslanmaz çelik yapı",
+      "Anti-alerjik, nikel içermeyen cilt dostu alaşım",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim",
+      "Ayarlanabilir 17 cm + 4 cm bilek zinciri"
+    ],
+    "isAdjustable": false,
+    "isViral": false,
+    "rating": 4.9,
+    "reviewCount": 101,
+    "originalPrice": 510
+  },
+  {
+    "id": "sc-sahmerdan-08",
+    "brand": "So Chic",
+    "name": "So Chic Minimal Göz Gümüş Şahmeran",
+    "category": "sahmerdan",
+    "price": 460,
+    "image": "/products/sc-sahmerdan-08-1.webp",
+    "gallery": [
+      "/products/sc-sahmerdan-08-1.webp",
+      "/products/sc-sahmerdan-08-2.webp",
+      "/products/sc-sahmerdan-08-3.webp"
+    ],
+    "description": "So Chic Minimal Göz Gümüş Şahmeran; So Chic modern İstanbul mücevher tasarım çizgisini yansıtan zarif oranları ve yüksek parlaklıktaki koruyucu kaplamasıyla uzun yıllar ilk günkü ışıltısını korur. El üstünde zarif bir hat çizen ince zincir mimarisi ve ayarlanabilir bilek bağlantısıyla modern yaz ve davet şıklığının imza parçasıdır.",
+    "material": "316L Paslanmaz Çelik · Yüksek Parlaklıklı Koruyucu Kaplama",
+    "specs": [
+      "Kararmaya ve suya dayanıklı 316L paslanmaz çelik yapı",
+      "Anti-alerjik, nikel içermeyen cilt dostu alaşım",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim",
+      "Ayarlanabilir 17 cm + 4 cm bilek zinciri"
+    ],
+    "isAdjustable": false,
+    "isViral": false,
+    "rating": 4.8,
+    "reviewCount": 129
+  },
+  {
+    "id": "sc-sahmerdan-09",
+    "brand": "So Chic",
+    "name": "So Chic Sonsuzluk Çiçeği Gümüş Şahmeran",
+    "category": "sahmerdan",
+    "price": 487,
+    "image": "/products/sc-sahmerdan-09-1.webp",
+    "gallery": [
+      "/products/sc-sahmerdan-09-1.webp",
+      "/products/sc-sahmerdan-09-2.webp",
+      "/products/sc-sahmerdan-09-3.webp"
+    ],
+    "description": "So Chic Sonsuzluk Çiçeği Gümüş Şahmeran; So Chic modern İstanbul mücevher tasarım çizgisini yansıtan zarif oranları ve yüksek parlaklıktaki koruyucu kaplamasıyla uzun yıllar ilk günkü ışıltısını korur. El üstünde zarif bir hat çizen ince zincir mimarisi ve ayarlanabilir bilek bağlantısıyla modern yaz ve davet şıklığının imza parçasıdır.",
+    "material": "316L Paslanmaz Çelik · Yüksek Parlaklıklı Koruyucu Kaplama",
+    "specs": [
+      "Kararmaya ve suya dayanıklı 316L paslanmaz çelik yapı",
+      "Anti-alerjik, nikel içermeyen cilt dostu alaşım",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim",
+      "Ayarlanabilir 17 cm + 4 cm bilek zinciri"
+    ],
+    "isAdjustable": false,
+    "isViral": false,
+    "rating": 4.9,
+    "reviewCount": 143
+  },
+  {
+    "id": "sc-sahmerdan-10",
+    "brand": "So Chic",
+    "name": "So Chic Mavi Balık Çift Taraflı Gümüş Şahmeran · Edition",
+    "category": "sahmerdan",
+    "price": 514,
+    "image": "/products/sc-sahmerdan-10-1.webp",
+    "gallery": [
+      "/products/sc-sahmerdan-10-1.webp",
+      "/products/sc-sahmerdan-10-2.webp",
+      "/products/sc-sahmerdan-10-3.webp"
+    ],
+    "description": "So Chic Mavi Balık Çift Taraflı Gümüş Şahmeran · Edition; So Chic modern İstanbul mücevher tasarım çizgisini yansıtan zarif oranları ve yüksek parlaklıktaki koruyucu kaplamasıyla uzun yıllar ilk günkü ışıltısını korur. El üstünde zarif bir hat çizen ince zincir mimarisi ve ayarlanabilir bilek bağlantısıyla modern yaz ve davet şıklığının imza parçasıdır.",
+    "material": "316L Paslanmaz Çelik · Yüksek Parlaklıklı Koruyucu Kaplama",
+    "specs": [
+      "Kararmaya ve suya dayanıklı 316L paslanmaz çelik yapı",
+      "Anti-alerjik, nikel içermeyen cilt dostu alaşım",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim",
+      "Ayarlanabilir 17 cm + 4 cm bilek zinciri"
+    ],
+    "isAdjustable": false,
+    "isViral": false,
+    "rating": 4.7,
+    "reviewCount": 157
+  },
+  {
+    "id": "sc-sahmerdan-11",
+    "brand": "So Chic",
+    "name": "So Chic Deniz Yıldızı Gümüş Şahmeran",
+    "category": "sahmerdan",
+    "price": 541,
+    "image": "/products/sc-sahmerdan-11-1.webp",
+    "gallery": [
+      "/products/sc-sahmerdan-11-1.webp",
+      "/products/sc-sahmerdan-11-2.webp",
+      "/products/sc-sahmerdan-11-3.webp"
+    ],
+    "description": "So Chic Deniz Yıldızı Gümüş Şahmeran; So Chic modern tasarım çizgisini yansıtan zarif el üstü zincir formu ve kararmaya dirençli parlak kaplamasıyla şıklığınızı tamamlar.",
+    "material": "316L Paslanmaz Çelik · Yüksek Parlaklıklı Koruyucu Kaplama",
+    "specs": [
+      "Kararmaya ve suya dayanıklı 316L paslanmaz çelik yapı",
+      "Anti-alerjik, nikel içermeyen cilt dostu alaşım",
+      "Ayarlanabilir 17 cm + 4 cm bilek zinciri",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim"
+    ],
+    "isAdjustable": false,
+    "isViral": false,
+    "rating": 4.8,
+    "reviewCount": 47,
+    "originalPrice": 640
+  },
+  {
+    "id": "sc-sahmerdan-12",
+    "brand": "So Chic",
+    "name": "So Chic Kayıp Balık Gümüş Şahmeran",
+    "category": "sahmerdan",
+    "price": 568,
+    "image": "/products/sc-sahmerdan-12-1.webp",
+    "gallery": [
+      "/products/sc-sahmerdan-12-1.webp",
+      "/products/sc-sahmerdan-12-2.webp",
+      "/products/sc-sahmerdan-12-3.webp"
+    ],
+    "description": "So Chic Kayıp Balık Gümüş Şahmeran; So Chic modern tasarım çizgisini yansıtan zarif el üstü zincir formu ve kararmaya dirençli parlak kaplamasıyla şıklığınızı tamamlar.",
+    "material": "316L Paslanmaz Çelik · Yüksek Parlaklıklı Koruyucu Kaplama",
+    "specs": [
+      "Kararmaya ve suya dayanıklı 316L paslanmaz çelik yapı",
+      "Anti-alerjik, nikel içermeyen cilt dostu alaşım",
+      "Ayarlanabilir 17 cm + 4 cm bilek zinciri",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim"
+    ],
+    "isAdjustable": false,
+    "isViral": false,
+    "rating": 4.8,
+    "reviewCount": 47
+  },
+  {
+    "id": "sw-yuzuk-01",
+    "brand": "Swarovski",
+    "name": "Swarovski Matrix Altın Tonlu Fasetli Kristal Yüzük",
+    "category": "yuzuk",
+    "price": 331,
+    "image": "/products/sw-yuzuk-01-1.webp",
+    "gallery": [
+      "/products/sw-yuzuk-01-1.webp",
+      "/products/sw-yuzuk-01-2.webp",
+      "/products/sw-yuzuk-01-3.webp"
+    ],
+    "description": "Swarovski Matrix Altın Tonlu Fasetli Kristal Yüzük; Swarovski kristal ustalığından ilham alan hassas faset kesimleri ve parlak yüzeyiyle ışığı her açıdan kusursuz yansıtır. Zarif oranları sayesinde gündüzden geceye tüm stillere zahmetsizce eşlik eder.",
+    "material": "316L Paslanmaz Çelik · Yüksek Parlaklıklı Fasetli Kristal",
+    "specs": [
+      "Hassas faset kesimli yüksek parlaklıklı kristal taş işçiliği",
+      "Kararmaya ve suya dirençli anti-alerjik gövde",
+      "6–10 standart beden aralığı · İç kavisli konfor bandı",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim"
+    ],
+    "isAdjustable": false,
+    "badge": "İkonik",
+    "isViral": true,
+    "rating": 4.8,
+    "reviewCount": 64,
+    "originalPrice": 390
+  },
+  {
+    "id": "sw-yuzuk-02",
+    "brand": "Swarovski",
+    "name": "Swarovski Hyperbola Fasetli Kristal Yüzük",
+    "category": "yuzuk",
+    "price": 361,
+    "image": "/products/sw-yuzuk-02-1.webp",
+    "gallery": [
+      "/products/sw-yuzuk-02-1.webp",
+      "/products/sw-yuzuk-02-2.webp",
+      "/products/sw-yuzuk-02-3.webp"
+    ],
+    "description": "Swarovski Hyperbola Fasetli Kristal Yüzük; Swarovski kristal ustalığından ilham alan hassas faset kesimleri ve parlak yüzeyiyle ışığı her açıdan kusursuz yansıtır. Zarif oranları sayesinde gündüzden geceye tüm stillere zahmetsizce eşlik eder.",
+    "material": "316L Paslanmaz Çelik · Yüksek Parlaklıklı Fasetli Kristal",
+    "specs": [
+      "Hassas faset kesimli yüksek parlaklıklı kristal taş işçiliği",
+      "Kararmaya ve suya dirençli anti-alerjik gövde",
+      "6–10 standart beden aralığı · İç kavisli konfor bandı",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim"
+    ],
+    "isAdjustable": false,
+    "badge": "Viral",
+    "isViral": true,
+    "rating": 4.9,
+    "reviewCount": 81,
+    "originalPrice": 425
+  },
+  {
+    "id": "sw-yuzuk-03",
+    "brand": "Swarovski",
+    "name": "Swarovski Chroma Altın Tonlu Fasetli Kristal Yüzük",
+    "category": "yuzuk",
+    "price": 391,
+    "image": "/products/sw-yuzuk-03-1.webp",
+    "gallery": [
+      "/products/sw-yuzuk-03-1.webp",
+      "/products/sw-yuzuk-03-2.webp",
+      "/products/sw-yuzuk-03-3.webp"
+    ],
+    "description": "Swarovski Chroma Altın Tonlu Fasetli Kristal Yüzük; Swarovski kristal ustalığından ilham alan hassas faset kesimleri ve parlak yüzeyiyle ışığı her açıdan kusursuz yansıtır. Zarif oranları sayesinde gündüzden geceye tüm stillere zahmetsizce eşlik eder.",
+    "material": "316L Paslanmaz Çelik · Yüksek Parlaklıklı Fasetli Kristal",
+    "specs": [
+      "Hassas faset kesimli yüksek parlaklıklı kristal taş işçiliği",
+      "Kararmaya ve suya dirençli anti-alerjik gövde",
+      "6–10 standart beden aralığı · İç kavisli konfor bandı",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim"
+    ],
+    "isAdjustable": false,
+    "isViral": false,
+    "rating": 4.8,
+    "reviewCount": 98
+  },
+  {
+    "id": "pd-yuzuk-01",
+    "brand": "Pandora",
+    "name": "Pandora Timeless İki Renkli Çapraz Pavé Yüzük",
+    "category": "yuzuk",
+    "price": 413,
+    "originalPrice": 485,
+    "image": "/products/pd-yuzuk-01-1.webp",
+    "gallery": [
+      "/products/pd-yuzuk-01-1.webp",
+      "/products/pd-yuzuk-01-2.webp",
+      "/products/pd-yuzuk-01-3.webp"
+    ],
+    "description": "Pandora Timeless İki Renkli Çapraz Pavé Yüzük; Pandora zamansız mücevher estetiğini yansıtan rafine hatları ve pürüzsüz yüzey işçiliğiyle günlük ve özel davet kombinlerine zahmetsizce eşlik eder. Parmakta yumuşak oturuş sağlayan iç kavisli konfor bandı ve kararmaya karşı dirençli cilalı gövdesiyle her mevsim ışıltısını korur.",
+    "material": "316L Paslanmaz Çelik · Rodyum & 18K Kaplama, Pavé Zirkon",
+    "specs": [
+      "El cilalamalı pürüzsüz yüzey & ikonik klips detayı",
+      "Anti-alerjik, nikel içermeyen cilt dostu alaşım",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim",
+      "6–10 standart beden aralığı"
+    ],
+    "isAdjustable": false,
+    "badge": "İkonik",
+    "isViral": true,
+    "rating": 4.8,
+    "reviewCount": 42
+  },
+  {
+    "id": "pd-yuzuk-02",
+    "brand": "Pandora",
+    "name": "Pandora Timeless Tiara Baget Taşlı Yüzük",
+    "category": "yuzuk",
+    "price": 443,
+    "image": "/products/pd-yuzuk-02-1.webp",
+    "gallery": [
+      "/products/pd-yuzuk-02-1.webp",
+      "/products/pd-yuzuk-02-2.webp",
+      "/products/pd-yuzuk-02-3.webp"
+    ],
+    "description": "Pandora Timeless Tiara Baget Taşlı Yüzük; Pandora zamansız mücevher estetiğini yansıtan rafine hatları ve pürüzsüz yüzey işçiliğiyle günlük ve özel davet kombinlerine zahmetsizce eşlik eder. Parmakta yumuşak oturuş sağlayan iç kavisli konfor bandı ve kararmaya karşı dirençli cilalı gövdesiyle her mevsim ışıltısını korur.",
+    "material": "316L Paslanmaz Çelik · Rodyum & 18K Kaplama, Pavé Zirkon",
+    "specs": [
+      "El cilalamalı pürüzsüz yüzey & ikonik klips detayı",
+      "Anti-alerjik, nikel içermeyen cilt dostu alaşım",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim",
+      "6–10 standart beden aralığı"
+    ],
+    "isAdjustable": false,
+    "badge": "Çok Satan",
+    "isViral": true,
+    "rating": 4.9,
+    "reviewCount": 61,
+    "originalPrice": 525
+  },
+  {
+    "id": "pd-yuzuk-03",
+    "brand": "Pandora",
+    "name": "Pandora Timeless Sparkling Stella Pavé Yüzük",
+    "category": "yuzuk",
+    "price": 473,
+    "image": "/products/pd-yuzuk-03-1.webp",
+    "gallery": [
+      "/products/pd-yuzuk-03-1.webp",
+      "/products/pd-yuzuk-03-2.webp",
+      "/products/pd-yuzuk-03-3.webp"
+    ],
+    "description": "Pandora Timeless Sparkling Stella Pavé Yüzük; Pandora zamansız mücevher estetiğini yansıtan rafine hatları ve pürüzsüz yüzey işçiliğiyle günlük ve özel davet kombinlerine zahmetsizce eşlik eder. Parmakta yumuşak oturuş sağlayan iç kavisli konfor bandı ve kararmaya karşı dirençli cilalı gövdesiyle her mevsim ışıltısını korur.",
+    "material": "316L Paslanmaz Çelik · Rodyum & 18K Kaplama, Pavé Zirkon",
+    "specs": [
+      "El cilalamalı pürüzsüz yüzey & ikonik klips detayı",
+      "Anti-alerjik, nikel içermeyen cilt dostu alaşım",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim",
+      "6–10 standart beden aralığı"
+    ],
+    "isAdjustable": false,
+    "isViral": false,
+    "rating": 4.8,
+    "reviewCount": 80
+  },
+  {
+    "id": "pd-yuzuk-04",
+    "brand": "Pandora",
+    "name": "Pandora Gümüş Işıltılı Stella Baget Yüzük",
+    "category": "yuzuk",
+    "price": 503,
+    "image": "/products/pd-yuzuk-04-1.webp",
+    "gallery": [
+      "/products/pd-yuzuk-04-1.webp",
+      "/products/pd-yuzuk-04-2.webp",
+      "/products/pd-yuzuk-04-3.webp"
+    ],
+    "description": "Pandora Gümüş Işıltılı Stella Baget Yüzük; Pandora zamansız mücevher estetiğini yansıtan rafine hatları ve pürüzsüz yüzey işçiliğiyle günlük ve özel davet kombinlerine zahmetsizce eşlik eder. Parmakta yumuşak oturuş sağlayan iç kavisli konfor bandı ve kararmaya karşı dirençli cilalı gövdesiyle her mevsim ışıltısını korur.",
+    "material": "316L Paslanmaz Çelik · Rodyum & 18K Kaplama, Pavé Zirkon",
+    "specs": [
+      "El cilalamalı pürüzsüz yüzey & ikonik klips detayı",
+      "Anti-alerjik, nikel içermeyen cilt dostu alaşım",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim",
+      "6–10 standart beden aralığı"
+    ],
+    "isAdjustable": false,
+    "isViral": false,
+    "rating": 4.9,
+    "reviewCount": 99
+  },
+  {
+    "id": "sc-yuzuk-01",
+    "brand": "So Chic",
+    "name": "So Chic Celestina Gümüş Yüzük",
+    "category": "yuzuk",
+    "price": 525,
+    "image": "/products/sc-yuzuk-01-1.webp",
+    "gallery": [
+      "/products/sc-yuzuk-01-1.webp",
+      "/products/sc-yuzuk-01-2.webp",
+      "/products/sc-yuzuk-01-3.webp"
+    ],
+    "description": "So Chic Celestina Gümüş Yüzük; So Chic modern İstanbul mücevher tasarım çizgisini yansıtan zarif oranları ve yüksek parlaklıktaki koruyucu kaplamasıyla uzun yıllar ilk günkü ışıltısını korur. Parmakta yumuşak oturuş sağlayan iç kavisli konfor bandı ve kararmaya karşı dirençli cilalı gövdesiyle her mevsim ışıltısını korur.",
+    "material": "316L Paslanmaz Çelik · Yüksek Parlaklıklı Koruyucu Kaplama",
+    "specs": [
+      "Kararmaya ve suya dayanıklı 316L paslanmaz çelik yapı",
+      "Anti-alerjik, nikel içermeyen cilt dostu alaşım",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim",
+      "6–10 standart beden aralığı"
+    ],
+    "isAdjustable": false,
+    "badge": "Çok Satan",
+    "isViral": true,
+    "rating": 4.7,
+    "reviewCount": 31
+  },
+  {
+    "id": "sc-yuzuk-02",
+    "brand": "So Chic",
+    "name": "So Chic Lumora Ayarlanabilir Gümüş Yüzük",
+    "category": "yuzuk",
+    "price": 555,
+    "image": "/products/sc-yuzuk-02-1.webp",
+    "gallery": [
+      "/products/sc-yuzuk-02-1.webp",
+      "/products/sc-yuzuk-02-2.webp",
+      "/products/sc-yuzuk-02-3.webp"
+    ],
+    "description": "So Chic Lumora Ayarlanabilir Gümüş Yüzük; So Chic modern İstanbul mücevher tasarım çizgisini yansıtan zarif oranları ve yüksek parlaklıktaki koruyucu kaplamasıyla uzun yıllar ilk günkü ışıltısını korur. Parmakta yumuşak oturuş sağlayan iç kavisli konfor bandı ve kararmaya karşı dirençli cilalı gövdesiyle her mevsim ışıltısını korur.",
+    "material": "316L Paslanmaz Çelik · Yüksek Parlaklıklı Koruyucu Kaplama",
+    "specs": [
+      "Kararmaya ve suya dayanıklı 316L paslanmaz çelik yapı",
+      "Anti-alerjik, nikel içermeyen cilt dostu alaşım",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim",
+      "Ayarlanabilir esnek gövde (tüm parmaklara uyumlu)"
+    ],
+    "isAdjustable": true,
+    "isViral": false,
+    "rating": 4.8,
+    "reviewCount": 45,
+    "originalPrice": 655
+  },
+  {
+    "id": "sc-yuzuk-03",
+    "brand": "So Chic",
+    "name": "So Chic Avangard Ayarlanabilir Gümüş Yüzük",
+    "category": "yuzuk",
+    "price": 585,
+    "image": "/products/sc-yuzuk-03-1.webp",
+    "gallery": [
+      "/products/sc-yuzuk-03-1.webp",
+      "/products/sc-yuzuk-03-2.webp",
+      "/products/sc-yuzuk-03-3.webp"
+    ],
+    "description": "So Chic Avangard Ayarlanabilir Gümüş Yüzük; So Chic modern İstanbul mücevher tasarım çizgisini yansıtan zarif oranları ve yüksek parlaklıktaki koruyucu kaplamasıyla uzun yıllar ilk günkü ışıltısını korur. Parmakta yumuşak oturuş sağlayan iç kavisli konfor bandı ve kararmaya karşı dirençli cilalı gövdesiyle her mevsim ışıltısını korur.",
+    "material": "316L Paslanmaz Çelik · Yüksek Parlaklıklı Koruyucu Kaplama",
+    "specs": [
+      "Kararmaya ve suya dayanıklı 316L paslanmaz çelik yapı",
+      "Anti-alerjik, nikel içermeyen cilt dostu alaşım",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim",
+      "Ayarlanabilir esnek gövde (tüm parmaklara uyumlu)"
+    ],
+    "isAdjustable": true,
+    "badge": "Yeni",
+    "isViral": false,
+    "rating": 4.9,
+    "reviewCount": 59
+  },
+  {
+    "id": "sw-saat-01",
+    "brand": "Swarovski",
+    "name": "Swarovski Dextera Altın Tonlu Kristal Kadran Çelik Saat",
+    "category": "saat",
+    "price": 711,
+    "image": "/products/sw-saat-01-1.webp",
+    "gallery": [
+      "/products/sw-saat-01-1.webp",
+      "/products/sw-saat-01-2.webp",
+      "/products/sw-saat-01-3.webp"
+    ],
+    "description": "Swarovski Dextera Altın Tonlu Kristal Kadran Çelik Saat; Swarovski kristal ustalığından ilham alan hassas faset kesimleri ve parlak yüzeyiyle ışığı her açıdan kusursuz yansıtır. Zarif oranları sayesinde gündüzden geceye tüm stillere zahmetsizce eşlik eder.",
+    "material": "316L Paslanmaz Çelik Kasa · Fasetli Kristal Kadran",
+    "specs": [
+      "Hassas faset kesimli yüksek parlaklıklı kristal taş işçiliği",
+      "Kararmaya ve suya dirençli anti-alerjik gövde",
+      "Hassas Japon Quartz mekanizma & 3 ATM su sıçrama koruması",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim"
+    ],
+    "isAdjustable": false,
+    "badge": "İkonik",
+    "isViral": true,
+    "rating": 4.8,
+    "reviewCount": 64,
+    "originalPrice": 840
+  },
+  {
+    "id": "sw-saat-02",
+    "brand": "Swarovski",
+    "name": "Swarovski Matrix Altın Tonlu Sekizgen Kesim Saat",
+    "category": "saat",
+    "price": 736,
+    "image": "/products/sw-saat-02-1.webp",
+    "gallery": [
+      "/products/sw-saat-02-1.webp",
+      "/products/sw-saat-02-2.webp",
+      "/products/sw-saat-02-3.webp"
+    ],
+    "description": "Swarovski Matrix Altın Tonlu Sekizgen Kesim Saat; Swarovski kristal ustalığından ilham alan hassas faset kesimleri ve parlak yüzeyiyle ışığı her açıdan kusursuz yansıtır. Zarif oranları sayesinde gündüzden geceye tüm stillere zahmetsizce eşlik eder.",
+    "material": "316L Paslanmaz Çelik Kasa · Fasetli Kristal Kadran",
+    "specs": [
+      "Hassas faset kesimli yüksek parlaklıklı kristal taş işçiliği",
+      "Kararmaya ve suya dirençli anti-alerjik gövde",
+      "Hassas Japon Quartz mekanizma & 3 ATM su sıçrama koruması",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim"
+    ],
+    "isAdjustable": false,
+    "badge": "Viral",
+    "isViral": true,
+    "rating": 4.9,
+    "reviewCount": 81,
+    "originalPrice": 870
+  },
+  {
+    "id": "sw-saat-03",
+    "brand": "Swarovski",
+    "name": "Swarovski Matrix Altın Tonlu Kristal Kadran Çelik Saat",
+    "category": "saat",
+    "price": 761,
+    "image": "/products/sw-saat-03-1.webp",
+    "gallery": [
+      "/products/sw-saat-03-1.webp",
+      "/products/sw-saat-03-2.webp",
+      "/products/sw-saat-03-3.webp"
+    ],
+    "description": "Swarovski Matrix Altın Tonlu Kristal Kadran Çelik Saat; Swarovski kristal ustalığından ilham alan hassas faset kesimleri ve parlak yüzeyiyle ışığı her açıdan kusursuz yansıtır. Zarif oranları sayesinde gündüzden geceye tüm stillere zahmetsizce eşlik eder.",
+    "material": "316L Paslanmaz Çelik Kasa · Fasetli Kristal Kadran",
+    "specs": [
+      "Hassas faset kesimli yüksek parlaklıklı kristal taş işçiliği",
+      "Kararmaya ve suya dirençli anti-alerjik gövde",
+      "Hassas Japon Quartz mekanizma & 3 ATM su sıçrama koruması",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim"
+    ],
+    "isAdjustable": false,
+    "isViral": false,
+    "rating": 4.8,
+    "reviewCount": 98
+  },
+  {
+    "id": "sw-saat-04",
+    "brand": "Swarovski",
+    "name": "Swarovski Signature Mavi Kristal Sekizgen Kesim Saat",
+    "category": "saat",
+    "price": 786,
+    "image": "/products/sw-saat-04-1.webp",
+    "gallery": [
+      "/products/sw-saat-04-1.webp",
+      "/products/sw-saat-04-2.webp",
+      "/products/sw-saat-04-3.webp"
+    ],
+    "description": "Swarovski Signature Mavi Kristal Sekizgen Kesim Saat; Swarovski kristal ustalığından ilham alan hassas faset kesimleri ve parlak yüzeyiyle ışığı her açıdan kusursuz yansıtır. Zarif oranları sayesinde gündüzden geceye tüm stillere zahmetsizce eşlik eder.",
+    "material": "316L Paslanmaz Çelik Kasa · Fasetli Kristal Kadran",
+    "specs": [
+      "Hassas faset kesimli yüksek parlaklıklı kristal taş işçiliği",
+      "Kararmaya ve suya dirençli anti-alerjik gövde",
+      "Hassas Japon Quartz mekanizma & 3 ATM su sıçrama koruması",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim"
+    ],
+    "isAdjustable": false,
+    "isViral": false,
+    "rating": 4.9,
+    "reviewCount": 115
+  },
+  {
+    "id": "sw-saat-05",
+    "brand": "Swarovski",
+    "name": "Swarovski Signature Kelepçe Saat",
+    "category": "saat",
+    "price": 811,
+    "image": "/products/sw-saat-05-1.webp",
+    "gallery": [
+      "/products/sw-saat-05-1.webp",
+      "/products/sw-saat-05-2.webp",
+      "/products/sw-saat-05-3.webp"
+    ],
+    "description": "Swarovski Signature Kelepçe Saat; Swarovski kristal ustalığından ilham alan hassas faset kesimleri ve parlak yüzeyiyle ışığı her açıdan kusursuz yansıtır. Zarif oranları sayesinde gündüzden geceye tüm stillere zahmetsizce eşlik eder.",
+    "material": "316L Paslanmaz Çelik Kasa · Fasetli Kristal Kadran",
+    "specs": [
+      "Hassas faset kesimli yüksek parlaklıklı kristal taş işçiliği",
+      "Kararmaya ve suya dirençli anti-alerjik gövde",
+      "Hassas Japon Quartz mekanizma & 3 ATM su sıçrama koruması",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim"
+    ],
+    "isAdjustable": false,
+    "isViral": false,
+    "rating": 4.8,
+    "reviewCount": 132,
+    "originalPrice": 955
+  },
+  {
+    "id": "sw-saat-06",
+    "brand": "Swarovski",
+    "name": "Swarovski Sublima Altın Tonlu Kelepçe Saat",
+    "category": "saat",
+    "price": 836,
+    "image": "/products/sw-saat-06-1.webp",
+    "gallery": [
+      "/products/sw-saat-06-1.webp",
+      "/products/sw-saat-06-2.webp",
+      "/products/sw-saat-06-3.webp"
+    ],
+    "description": "Swarovski Sublima Altın Tonlu Kelepçe Saat; Swarovski kristal ustalığından ilham alan hassas faset kesimleri ve parlak yüzeyiyle ışığı her açıdan kusursuz yansıtır. Zarif oranları sayesinde gündüzden geceye tüm stillere zahmetsizce eşlik eder.",
+    "material": "316L Paslanmaz Çelik Kasa · Fasetli Kristal Kadran",
+    "specs": [
+      "Hassas faset kesimli yüksek parlaklıklı kristal taş işçiliği",
+      "Kararmaya ve suya dirençli anti-alerjik gövde",
+      "Hassas Japon Quartz mekanizma & 3 ATM su sıçrama koruması",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim"
+    ],
+    "isAdjustable": false,
+    "isViral": false,
+    "rating": 4.9,
+    "reviewCount": 149
+  },
+  {
+    "id": "sw-saat-07",
+    "brand": "Swarovski",
+    "name": "Swarovski Idyllia Pembe Kristal Kalp Kesim Saat",
+    "category": "saat",
+    "price": 861,
+    "image": "/products/sw-saat-07-1.webp",
+    "gallery": [
+      "/products/sw-saat-07-1.webp",
+      "/products/sw-saat-07-2.webp",
+      "/products/sw-saat-07-3.webp"
+    ],
+    "description": "Swarovski Idyllia Pembe Kristal Kalp Kesim Saat; Swarovski kristal ustalığından ilham alan hassas faset kesimleri ve parlak yüzeyiyle ışığı her açıdan kusursuz yansıtır. Zarif oranları sayesinde gündüzden geceye tüm stillere zahmetsizce eşlik eder.",
+    "material": "316L Paslanmaz Çelik Kasa · Fasetli Kristal Kadran",
+    "specs": [
+      "Hassas faset kesimli yüksek parlaklıklı kristal taş işçiliği",
+      "Kararmaya ve suya dirençli anti-alerjik gövde",
+      "Hassas Japon Quartz mekanizma & 3 ATM su sıçrama koruması",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim"
+    ],
+    "isAdjustable": false,
+    "isViral": false,
+    "rating": 4.8,
+    "reviewCount": 166
+  },
+  {
+    "id": "sw-saat-08",
+    "brand": "Swarovski",
+    "name": "Swarovski Imber Altın Tonlu Kelepçe Saat",
+    "category": "saat",
+    "price": 886,
+    "image": "/products/sw-saat-08-1.webp",
+    "gallery": [
+      "/products/sw-saat-08-1.webp",
+      "/products/sw-saat-08-2.webp",
+      "/products/sw-saat-08-3.webp"
+    ],
+    "description": "Swarovski Imber Altın Tonlu Kelepçe Saat; Swarovski kristal ustalığından ilham alan hassas faset kesimleri ve parlak yüzeyiyle ışığı her açıdan kusursuz yansıtır. Zarif oranları sayesinde gündüzden geceye tüm stillere zahmetsizce eşlik eder.",
+    "material": "316L Paslanmaz Çelik Kasa · Fasetli Kristal Kadran",
+    "specs": [
+      "Hassas faset kesimli yüksek parlaklıklı kristal taş işçiliği",
+      "Kararmaya ve suya dirençli anti-alerjik gövde",
+      "Hassas Japon Quartz mekanizma & 3 ATM su sıçrama koruması",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim"
+    ],
+    "isAdjustable": false,
+    "isViral": false,
+    "rating": 4.9,
+    "reviewCount": 183
+  },
+  {
+    "id": "sw-saat-09",
+    "brand": "Swarovski",
+    "name": "Swarovski Imber Altın Tonlu Kristal Kadran Çelik Saat",
+    "category": "saat",
+    "price": 911,
+    "image": "/products/sw-saat-09-1.webp",
+    "gallery": [
+      "/products/sw-saat-09-1.webp",
+      "/products/sw-saat-09-2.webp",
+      "/products/sw-saat-09-3.webp"
+    ],
+    "description": "Swarovski Imber Altın Tonlu Kristal Kadran Çelik Saat; Swarovski kristal ustalığından ilham alan hassas faset kesimleri ve parlak yüzeyiyle ışığı her açıdan kusursuz yansıtır. Zarif oranları sayesinde gündüzden geceye tüm stillere zahmetsizce eşlik eder.",
+    "material": "316L Paslanmaz Çelik Kasa · Fasetli Kristal Kadran",
+    "specs": [
+      "Hassas faset kesimli yüksek parlaklıklı kristal taş işçiliği",
+      "Kararmaya ve suya dirençli anti-alerjik gövde",
+      "Hassas Japon Quartz mekanizma & 3 ATM su sıçrama koruması",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim"
+    ],
+    "isAdjustable": false,
+    "isViral": false,
+    "rating": 4.8,
+    "reviewCount": 200,
+    "originalPrice": 1075
+  },
+  {
+    "id": "sw-saat-10",
+    "brand": "Swarovski",
+    "name": "Swarovski Matrix Altın Tonlu Sekizgen Kesim Saat · Edition",
+    "category": "saat",
+    "price": 936,
+    "image": "/products/sw-saat-10-1.webp",
+    "gallery": [
+      "/products/sw-saat-10-1.webp",
+      "/products/sw-saat-10-2.webp",
+      "/products/sw-saat-10-3.webp"
+    ],
+    "description": "Swarovski Matrix Altın Tonlu Sekizgen Kesim Saat · Edition; Swarovski kristal ustalığından ilham alan hassas faset kesimleri ve parlak yüzeyiyle ışığı her açıdan kusursuz yansıtır. Zarif oranları sayesinde gündüzden geceye tüm stillere zahmetsizce eşlik eder.",
+    "material": "316L Paslanmaz Çelik Kasa · Fasetli Kristal Kadran",
+    "specs": [
+      "Hassas faset kesimli yüksek parlaklıklı kristal taş işçiliği",
+      "Kararmaya ve suya dirençli anti-alerjik gövde",
+      "Hassas Japon Quartz mekanizma & 3 ATM su sıçrama koruması",
+      "Özel Perle Rare kadife kese & mücevher kutusu ile gönderim"
+    ],
+    "isAdjustable": false,
+    "isViral": false,
+    "rating": 4.9,
+    "reviewCount": 217
+  }
+]

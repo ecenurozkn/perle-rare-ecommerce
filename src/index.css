@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+
+  /* Silver-White Airy Surfaces */
+  --color-surface-0: #FFFFFF;
+  --color-surface-50: #F8FAFC;
+  --color-surface-100: #F1F5F9;
+
+  /* Premium Baby Blue Palette (#89CFF0 Primary Accent) */
+  --color-baby-50: #F2FAFE;
+  --color-baby-100: #E3F4FC;
+  --color-baby-200: #C5E8F9;
+  --color-baby-300: #89CFF0;
+  --color-baby-400: #67BFE9;
+  --color-baby-500: #45AEE0;
+  --color-baby-700: #1D7BA8;
+  --color-baby-900: #0F3B54;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: #0F172A;
+    background-color: #F8FAFC;
+  }
+
+  button,
+  [role="button"] {
+    cursor: pointer;
+  }
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+/* Apple / Swarovski soft diffused elevation — no harsh lines */
+.shadow-soft {
+  box-shadow:
+    0 2px 12px -2px rgba(15, 23, 42, 0.04),
+    0 8px 28px -8px rgba(137, 207, 240, 0.16);
+}
+
+.shadow-soft-hover {
+  box-shadow:
+    0 8px 24px -6px rgba(15, 23, 42, 0.06),
+    0 18px 40px -10px rgba(137, 207, 240, 0.34);
+}
+
+.shadow-float {
+  box-shadow:
+    0 20px 50px -12px rgba(15, 23, 42, 0.14),
+    0 4px 16px -4px rgba(137, 207, 240, 0.22);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
